@@ -1,4 +1,4 @@
-# dbt Core: The Brutalist Blueprint
+# dbt Core
 
 ![dbt](https://img.shields.io/badge/dbt--core-1.9%2B-12d3c8?style=flat-square)
 ![Postgres](https://img.shields.io/badge/Postgres-18-0a0a0a?style=flat-square)
@@ -11,8 +11,6 @@ public data: **[Pagila](https://github.com/devrimgunduz/pagila)** — the standa
 Postgres sample database (a DVD-rental store, ~51k payments & rentals).
 **Both Postgres and dbt Core run in Docker** — no local Python required.
 Every step here maps to a **▶ LAB CHECKPOINT** in the slides.
-
-> 📊 **Slides:** https://thosangs.github.io/dbt_lecture/  ·  brutalist × teal, diagram-driven
 
 ### The stack
 
